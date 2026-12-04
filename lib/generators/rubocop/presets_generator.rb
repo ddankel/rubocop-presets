@@ -6,7 +6,7 @@ module Rubocop
 
     # Generator to copy preset files into project
     #
-    # rubocop:disable Rails/Output
+    # rubocop:disable-next Rails/Output
     class PresetsGenerator < Rails::Generators::Base
 
       def create_initializer
@@ -31,7 +31,6 @@ module Rubocop
       end
 
     end
-    # rubocop:enable Rails/Output
 
   end
 
