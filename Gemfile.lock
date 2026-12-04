@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    rubocop-presets (1.88.2.0)
+    rubocop-presets (1.93.0.0)
       rubocop (>= 1.43, < 1.94)
       rubocop-factory_bot (>= 2.26.1)
       rubocop-performance (>= 1.15, < 1.28)
